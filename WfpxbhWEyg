@@ -1,0 +1,37 @@
+import random
+
+# Generate a random list of 10 numbers
+random_list = [random.randint(1, 100) for i in range(10)]
+
+# Print the random list
+print(random_list)
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Generate a random number between 1 and 100
+random_number = random.randint(1, 100)
+
+# Print the random number
+print(random_number)
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the shuffled list
+print(random_list)
+
+# Find the maximum number in the list
+max_num = max(random_list)
+
+# Print the maximum number
+print(max_num)
+
+# Find the average of the numbers in the list
+average = sum(random_list) / len(random_list)
+
+# Print the average
+print(average)
